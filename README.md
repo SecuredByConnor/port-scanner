@@ -3,7 +3,7 @@
 **Built by me.**
 
 A simple and educational Python-based port scanner created to demonstrate fundamental network scanning, socket programming, and tool versioning techniques.  
-This repository contains iterative improvements of the scanner across different branches (v1, v2, v3) to showcase development progression and understanding.
+Each version of the scanner is kept on its own branch to show how it developed. So far there is one version, `v1`, with more to follow.
 
 ---
 
@@ -44,7 +44,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/SecuredByConnor/port-scanner
-cd port_scanner
+cd port-scanner
 ```
 ---
 
