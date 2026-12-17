@@ -4,6 +4,8 @@
 A simple and educational Python-based port scanner created to demonstrate fundamental network scanning, socket programming, and tool versioning techniques.  
 This repository contains iterative improvements of the scanner across different branches (v1, v2, v3) to showcase development progression and understanding.
 
+For authorised testing only. See the [Disclaimer](#disclaimer).
+
 ---
 
 ## 🚀 Features
